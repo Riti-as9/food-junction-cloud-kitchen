@@ -1,0 +1,466 @@
+import { MenuItem } from '@/types';
+
+// All prices in paise (₹1 = 100 paise). E.g. ₹249 = 24900.
+
+export const menuItems: MenuItem[] = [
+
+  // ─── CHEF SPECIALS ───────────────────────────────────────────
+  {
+    id: 'sp-01',
+    name: 'Saffron Butter Chicken',
+    description:
+      'Free-range chicken slow-cooked in a velvety tomato-cream sauce with hand-ground spices and a pinch of Kashmiri saffron. Served with house-made butter naan.',
+    price: 34900,
+    category: 'specials',
+    image: 'https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=800&auto=format&fit=crop&q=80',
+    dietary: ['gluten-free'],
+    preparationTime: 25,
+    available: true,
+    featured: true,
+  },
+  {
+    id: 'sp-02',
+    name: 'Dum Gosht Biryani',
+    description:
+      'Bone-in mutton slow-cooked with whole spices, then layered with aged basmati and dum-cooked in a sealed handi. Served with salan and raita.',
+    price: 32900,
+    category: 'specials',
+    image: 'https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=800&auto=format&fit=crop&q=80',
+    dietary: ['gluten-free'],
+    preparationTime: 35,
+    available: true,
+    featured: true,
+  },
+  {
+    id: 'sp-03',
+    name: 'Robata Tandoori Platter',
+    description:
+      'A sharing platter of seekh kebab, chicken tikka, paneer tikka, and achari fish tikka, grilled over live coals. Served with four chutneys and laccha onion.',
+    price: 44900,
+    category: 'specials',
+    image: 'https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=800&auto=format&fit=crop&q=80',
+    dietary: ['gluten-free'],
+    preparationTime: 30,
+    available: true,
+    featured: true,
+  },
+  {
+    id: 'sp-04',
+    name: 'Bengali Fish Curry Thali',
+    description:
+      'A complete Kolkata thali: rohu macher jhol, aloo posto, dal tadka, steamed rice, luchi, and mishti doi. Everything a Sunday lunch should be.',
+    price: 37900,
+    category: 'specials',
+    image: 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&auto=format&fit=crop&q=80',
+    dietary: ['gluten-free'],
+    preparationTime: 30,
+    available: true,
+    featured: false,
+  },
+
+  // ─── STARTERS ────────────────────────────────────────────────
+  {
+    id: 'ap-01',
+    name: 'Gilafi Seekh Kebab',
+    description:
+      'Hand-minced lamb with fresh ginger, green chilli, and coriander, skewered and grilled over live coals. Served with roomali roti and green chutney.',
+    price: 22900,
+    category: 'appetizers',
+    image: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800&auto=format&fit=crop&q=80',
+    dietary: ['spicy'],
+    preparationTime: 18,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'ap-02',
+    name: 'Crispy Corn Chaat',
+    description:
+      'Flash-fried corn tossed with pomegranate, diced cucumber, tamarind glaze, and chaat masala. Tangy, crunchy, and impossible to stop eating.',
+    price: 12900,
+    category: 'appetizers',
+    image: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian', 'vegan', 'gluten-free'],
+    preparationTime: 12,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'ap-03',
+    name: 'Malai Broccoli Tikka',
+    description:
+      'Broccoli florets marinated in hung curd, cashew paste, and green cardamom, roasted in the tandoor until charred outside and creamy inside.',
+    price: 16900,
+    category: 'appetizers',
+    image: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian', 'gluten-free'],
+    preparationTime: 20,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'ap-04',
+    name: 'Chingri Pakora',
+    description:
+      'Kolkata-style tiger prawn fritters in a light chickpea batter with kasuri methi and ajwain. Served with kasundi mustard dip.',
+    price: 24900,
+    category: 'appetizers',
+    image: 'https://images.unsplash.com/photo-1625943553852-781c6dd43fcd?w=800&auto=format&fit=crop&q=80',
+    dietary: ['spicy'],
+    preparationTime: 15,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'ap-05',
+    name: 'Dahi Puri Shots',
+    description:
+      'Six crisp semolina shells filled with spiced potato, sweetened yoghurt, date-tamarind chutney, and sev. Shoot them whole for the full burst.',
+    price: 11900,
+    category: 'appetizers',
+    image: 'https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian'],
+    preparationTime: 10,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'ap-06',
+    name: 'Hara Bhara Kebab',
+    description:
+      'Pan-fried patties of spinach, green peas, and cottage cheese, spiced with ginger and green chilli. Served with mint-coriander chutney.',
+    price: 13900,
+    category: 'appetizers',
+    image: 'https://images.unsplash.com/photo-1512058533999-cef5c9f9ee99?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian', 'gluten-free'],
+    preparationTime: 15,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'ap-07',
+    name: 'Chicken 65',
+    description:
+      'South Indian-style deep-fried chicken — boneless, intensely spiced with curry leaves, dried red chillies, and a touch of yoghurt marinade. Fiery and addictive.',
+    price: 19900,
+    category: 'appetizers',
+    image: 'https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800&auto=format&fit=crop&q=80',
+    dietary: ['spicy'],
+    preparationTime: 18,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'ap-08',
+    name: 'Paneer Tikka',
+    description:
+      'Cubes of house-made paneer marinated in spiced yoghurt with carom seeds, grilled to a perfect char. A timeless classic done properly.',
+    price: 17900,
+    category: 'appetizers',
+    image: 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian', 'gluten-free'],
+    preparationTime: 20,
+    available: true,
+    featured: false,
+  },
+
+  // ─── MAINS ───────────────────────────────────────────────────
+  {
+    id: 'mn-01',
+    name: 'Kosha Mangsho',
+    description:
+      'The definitive Kolkata mutton curry — slow-braised in a rich onion and tomato masala until the meat is tender and the oil floats on top. Served with luchi or steamed rice.',
+    price: 32900,
+    category: 'mains',
+    image: 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&auto=format&fit=crop&q=80',
+    dietary: ['gluten-free', 'spicy'],
+    preparationTime: 35,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'mn-02',
+    name: 'Dal Makhani',
+    description:
+      'Whole black lentils simmered for 18 hours with tomato, butter, and cream. The version you cannot recreate at home without the patience of a restaurant kitchen.',
+    price: 21900,
+    category: 'mains',
+    image: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian', 'gluten-free'],
+    preparationTime: 20,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'mn-03',
+    name: 'Macher Jhol',
+    description:
+      'Classic Bengali rohu fish curry with potatoes, cooked in a light mustard-turmeric gravy and finished with a tempering of nigella seeds. Best with steamed rice.',
+    price: 27900,
+    category: 'mains',
+    image: 'https://images.unsplash.com/photo-1626509653291-18d9a934b9db?w=800&auto=format&fit=crop&q=80',
+    dietary: ['gluten-free', 'dairy-free'],
+    preparationTime: 25,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'mn-04',
+    name: 'Paneer Lababdar',
+    description:
+      'Thick slabs of fresh paneer in a slow-roasted tomato and cashew gravy, finished with dried fenugreek and cream. Pairs perfectly with garlic naan.',
+    price: 23900,
+    category: 'mains',
+    image: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian', 'gluten-free'],
+    preparationTime: 22,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'mn-05',
+    name: 'Andhra Chicken Curry',
+    description:
+      'Chicken on the bone in a fiery Andhra-style masala of freshly ground spices, raw onion, and tomato. Uncompromisingly bold — not for the faint-hearted.',
+    price: 27900,
+    category: 'mains',
+    image: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&auto=format&fit=crop&q=80',
+    dietary: ['gluten-free', 'spicy'],
+    preparationTime: 28,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'mn-06',
+    name: 'Chhole Bhature',
+    description:
+      'Overnight-soaked black chickpeas cooked with whole spices, finished with dry mango powder. Two golden balloon-fried bhature that arrive puffed and crisp.',
+    price: 18900,
+    category: 'mains',
+    image: 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian', 'vegan'],
+    preparationTime: 20,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'mn-07',
+    name: 'Rogan Josh',
+    description:
+      'Kashmiri slow-braised bone-in lamb with Kashmiri chillies, whole spices, and dried ginger. The gravy is deep red, fragrant, and made for scooping with naan.',
+    price: 31900,
+    category: 'mains',
+    image: 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&auto=format&fit=crop&q=80',
+    dietary: ['gluten-free'],
+    preparationTime: 35,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'mn-08',
+    name: 'Aloo Posto',
+    description:
+      'Potatoes slow-cooked in a paste of white poppy seeds, green chilli, and mustard oil — a quintessentially Bengali comfort dish that tastes like Sunday at home.',
+    price: 15900,
+    category: 'mains',
+    image: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian', 'vegan', 'gluten-free'],
+    preparationTime: 18,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'mn-09',
+    name: 'Prawn Malai Curry',
+    description:
+      'Jumbo prawns simmered in a mild, fragrant coconut milk gravy with whole spices and a whisper of sugar. The Bengali coastal classic.',
+    price: 34900,
+    category: 'mains',
+    image: 'https://images.unsplash.com/photo-1625943553852-781c6dd43fcd?w=800&auto=format&fit=crop&q=80',
+    dietary: ['gluten-free', 'dairy-free'],
+    preparationTime: 25,
+    available: true,
+    featured: false,
+  },
+
+  // ─── DESSERTS ────────────────────────────────────────────────
+  {
+    id: 'ds-01',
+    name: 'Mishti Doi',
+    description:
+      'Sweetened curd set in earthen matka pots overnight. The signature Kolkata dessert — mild, creamy, and slightly caramel-toned from the jaggery.',
+    price: 7900,
+    category: 'desserts',
+    image: 'https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian', 'gluten-free'],
+    preparationTime: 5,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'ds-02',
+    name: 'Warm Gulab Jamun',
+    description:
+      'Soft milk-solid dumplings soaked in saffron and cardamom syrup, served warm with a scoop of chilled kulfi and crushed pistachios.',
+    price: 11900,
+    category: 'desserts',
+    image: 'https://images.unsplash.com/photo-1666869929693-1ae2a2b44de5?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian'],
+    preparationTime: 10,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'ds-03',
+    name: 'Saffron Kulfi',
+    description:
+      'Dense, hand-churned ice cream made with reduced whole milk, saffron, and pistachios. Set in traditional matka moulds and served with falooda sev.',
+    price: 9900,
+    category: 'desserts',
+    image: 'https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian', 'gluten-free'],
+    preparationTime: 5,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'ds-04',
+    name: 'Rasmalai',
+    description:
+      'Soft chenna discs soaked in chilled cardamom-scented reduced milk, garnished with pistachios and rose petals. Refined, delicate, and worth every bite.',
+    price: 12900,
+    category: 'desserts',
+    image: 'https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian', 'gluten-free'],
+    preparationTime: 8,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'ds-05',
+    name: 'Gajar Halwa',
+    description:
+      'Slow-cooked red carrot halwa with ghee, khoya, and green cardamom. Served warm with a scoop of vanilla ice cream. The kind of dessert that makes people call home.',
+    price: 12900,
+    category: 'desserts',
+    image: 'https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian', 'gluten-free'],
+    preparationTime: 8,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'ds-06',
+    name: 'Sandesh',
+    description:
+      'Classic Bengali fresh-cheese sweet flavoured with cardamom and finished with a touch of saffron. Three pieces, handmade in the traditional style.',
+    price: 8900,
+    category: 'desserts',
+    image: 'https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian', 'gluten-free'],
+    preparationTime: 5,
+    available: true,
+    featured: false,
+  },
+
+  // ─── BEVERAGES ───────────────────────────────────────────────
+  {
+    id: 'bv-01',
+    name: 'Rose Lassi',
+    description:
+      'Thick, hand-churned yoghurt blended with Rooh Afza, bruised cardamom, and finished with a layer of fresh cream.',
+    price: 7900,
+    category: 'beverages',
+    image: 'https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian', 'gluten-free'],
+    preparationTime: 5,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'bv-02',
+    name: 'Masala Chai',
+    description:
+      'Strong Assam tea brewed with fresh ginger, cinnamon, black cardamom, and cloves. Served warm in a clay kulhad.',
+    price: 4900,
+    category: 'beverages',
+    image: 'https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian', 'gluten-free'],
+    preparationTime: 8,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'bv-03',
+    name: 'Jaljeera Cooler',
+    description:
+      'Ice-cold cumin water with black salt, fresh mint, and lime. Tangy and the perfect antidote to rich food.',
+    price: 4900,
+    category: 'beverages',
+    image: 'https://images.unsplash.com/photo-1621263764928-df1444c5e859?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegan', 'gluten-free'],
+    preparationTime: 5,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'bv-04',
+    name: 'Aam Panna',
+    description:
+      'Raw mango cooler with roasted cumin, black salt, and mint. Tart, refreshing, and deeply summery.',
+    price: 5900,
+    category: 'beverages',
+    image: 'https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegan', 'gluten-free'],
+    preparationTime: 5,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'bv-05',
+    name: 'Thandai',
+    description:
+      'A chilled milk drink blended with almonds, fennel seeds, rose petals, cardamom, and saffron. Rich, fragrant, and best served ice-cold.',
+    price: 8900,
+    category: 'beverages',
+    image: 'https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian', 'gluten-free'],
+    preparationTime: 5,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'bv-06',
+    name: 'Mango Lassi',
+    description:
+      'Ripe Alphonso mango pulp blended with thick yoghurt and a pinch of cardamom. No added sugar — the fruit earns its keep.',
+    price: 8900,
+    category: 'beverages',
+    image: 'https://images.unsplash.com/photo-1553361371-9b22f78e8b1d?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian', 'gluten-free'],
+    preparationTime: 5,
+    available: true,
+    featured: false,
+  },
+  {
+    id: 'bv-07',
+    name: 'Cold Coffee',
+    description:
+      'Strong filter coffee blended with chilled milk, a touch of condensed milk, and ice. The South Indian café favourite, done right.',
+    price: 6900,
+    category: 'beverages',
+    image: 'https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&auto=format&fit=crop&q=80',
+    dietary: ['vegetarian', 'gluten-free'],
+    preparationTime: 5,
+    available: true,
+    featured: false,
+  },
+];
+
+export const featuredItems = menuItems.filter((item) => item.featured);
+
+export const getItemById = (id: string): MenuItem | undefined =>
+  menuItems.find((item) => item.id === id);
+
+export const getItemsByCategory = (category: MenuItem['category']): MenuItem[] =>
+  menuItems.filter((item) => item.category === category);
